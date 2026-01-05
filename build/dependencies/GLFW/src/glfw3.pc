@@ -1,7 +1,7 @@
-prefix=C:/Program Files (x86)/hello_window
+prefix=C:/Program Files (x86)/miengine
 exec_prefix=${prefix}
-includedir=C:/Program Files (x86)/hello_window/include
-libdir=C:/Program Files (x86)/hello_window/lib
+includedir=C:/Program Files (x86)/miengine/include
+libdir=C:/Program Files (x86)/miengine/lib
 
 Name: GLFW
 Description: A multi-platform library for OpenGL, window and input

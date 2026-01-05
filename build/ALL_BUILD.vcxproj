@@ -178,9 +178,9 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{9579DE9E-826F-3318-B0A0-CFF5A427B720}</Project>
       <Name>glfw</Name>
     </ProjectReference>
-    <ProjectReference Include="C:\Projects\Cpp\MiEngine\build\hello_window.vcxproj">
-      <Project>{B192414A-97FF-3E86-9099-F3AB70293F2E}</Project>
-      <Name>hello_window</Name>
+    <ProjectReference Include="C:\Projects\Cpp\MiEngine\build\miengine.vcxproj">
+      <Project>{B4C56560-BE70-36F6-BB3F-C556AA75E209}</Project>
+      <Name>miengine</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

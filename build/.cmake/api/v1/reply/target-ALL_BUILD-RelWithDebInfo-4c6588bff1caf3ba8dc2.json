@@ -17,13 +17,13 @@
 	"dependencies" : 
 	[
 		{
-			"id" : "hello_window::@6890427a1f51a3e7e1df"
-		},
-		{
 			"id" : "glfw::@5b66083ff58f70ea9d50"
 		},
 		{
 			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "miengine::@6890427a1f51a3e7e1df"
 		}
 	],
 	"folder" : 

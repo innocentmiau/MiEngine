@@ -122,7 +122,7 @@ CMAKE_INSTALL_MANDIR:PATH=
 CMAKE_INSTALL_OLDINCLUDEDIR:PATH=/usr/include
 
 //Install path prefix, prepended onto install directories.
-CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/hello_window
+CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/miengine
 
 //Run-time variable data (LOCALSTATEDIR/run)
 CMAKE_INSTALL_RUNSTATEDIR:PATH=
@@ -169,7 +169,7 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=hello_window
+CMAKE_PROJECT_NAME:STATIC=miengine
 
 //Value Computed by CMake
 CMAKE_PROJECT_VERSION:STATIC=1.0.0
@@ -301,13 +301,13 @@ OPENGL_glu_LIBRARY:STRING=glu32
 USE_MSVC_RUNTIME_LIBRARY_DLL:BOOL=ON
 
 //Value Computed by CMake
-hello_window_BINARY_DIR:STATIC=C:/Projects/Cpp/MiEngine/build
+miengine_BINARY_DIR:STATIC=C:/Projects/Cpp/MiEngine/build
 
 //Value Computed by CMake
-hello_window_IS_TOP_LEVEL:STATIC=ON
+miengine_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
-hello_window_SOURCE_DIR:STATIC=C:/Projects/Cpp/MiEngine
+miengine_SOURCE_DIR:STATIC=C:/Projects/Cpp/MiEngine
 
 
 ########################
@@ -493,5 +493,5 @@ OPENGL_gl_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: OPENGL_glu_LIBRARY
 OPENGL_glu_LIBRARY-ADVANCED:INTERNAL=1
 //CMAKE_INSTALL_PREFIX during last run
-_GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=C:/Program Files (x86)/hello_window
+_GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=C:/Program Files (x86)/miengine
 

@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "Release/hello_window.exe"
+			"path" : "Release/miengine.exe"
 		},
 		{
-			"path" : "Release/hello_window.pdb"
+			"path" : "Release/miengine.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -122,7 +122,7 @@
 			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
 		}
 	],
-	"id" : "hello_window::@6890427a1f51a3e7e1df",
+	"id" : "miengine::@6890427a1f51a3e7e1df",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -152,8 +152,8 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "hello_window",
-	"nameOnDisk" : "hello_window.exe",
+	"name" : "miengine",
+	"nameOnDisk" : "miengine.exe",
 	"paths" : 
 	{
 		"build" : ".",

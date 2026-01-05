@@ -755,7 +755,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "C:/Program Files (x86)/hello_window"
+			"value" : "C:/Program Files (x86)/miengine"
 		},
 		{
 			"name" : "CMAKE_INSTALL_RUNSTATEDIR",
@@ -991,7 +991,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "hello_window"
+			"value" : "miengine"
 		},
 		{
 			"name" : "CMAKE_PROJECT_VERSION",
@@ -1631,10 +1631,10 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "C:/Program Files (x86)/hello_window"
+			"value" : "C:/Program Files (x86)/miengine"
 		},
 		{
-			"name" : "hello_window_BINARY_DIR",
+			"name" : "miengine_BINARY_DIR",
 			"properties" : 
 			[
 				{
@@ -1646,7 +1646,7 @@
 			"value" : "C:/Projects/Cpp/MiEngine/build"
 		},
 		{
-			"name" : "hello_window_IS_TOP_LEVEL",
+			"name" : "miengine_IS_TOP_LEVEL",
 			"properties" : 
 			[
 				{
@@ -1658,7 +1658,7 @@
 			"value" : "ON"
 		},
 		{
-			"name" : "hello_window_SOURCE_DIR",
+			"name" : "miengine_SOURCE_DIR",
 			"properties" : 
 			[
 				{

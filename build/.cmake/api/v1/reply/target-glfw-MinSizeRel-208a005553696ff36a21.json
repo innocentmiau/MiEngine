@@ -12,7 +12,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "dependencies/GLFW/src/Release/glfw3.lib"
+			"path" : "dependencies/GLFW/src/MinSizeRel/glfw3.lib"
 		}
 	],
 	"backtrace" : 1,
@@ -111,7 +111,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "/DWIN32 /D_WINDOWS /W3 /MD /O2 /Ob2 /DNDEBUG"
+					"fragment" : "/DWIN32 /D_WINDOWS /W3 /MD /O1 /Ob1 /DNDEBUG"
 				},
 				{
 					"backtrace" : 3,
@@ -209,7 +209,7 @@
 		],
 		"prefix" : 
 		{
-			"path" : "C:/Program Files (x86)/hello_window"
+			"path" : "C:/Program Files (x86)/miengine"
 		}
 	},
 	"name" : "glfw",

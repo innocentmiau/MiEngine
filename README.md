@@ -34,6 +34,8 @@ Dei o nome de **MiEngine**(Vindo de MiGames, um nome que dei ao meu grupo solo d
 - Iluminação básica através de shaders, com suporte para costumização do shaders e suporte para múltiplos shaders.
 - Arquitetura Entity Component System (ECS).
 
+<img src="ReadMeImages/screenshot1.png" width="600">
+
 ---
 
 ## Organização do Projeto
