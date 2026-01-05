@@ -1,0 +1,11 @@
+C:/Projects/Cpp/MiEngine/build/CMakeFiles/hello_window.dir
+C:/Projects/Cpp/MiEngine/build/CMakeFiles/INSTALL.dir
+C:/Projects/Cpp/MiEngine/build/CMakeFiles/ALL_BUILD.dir
+C:/Projects/Cpp/MiEngine/build/CMakeFiles/ZERO_CHECK.dir
+C:/Projects/Cpp/MiEngine/build/dependencies/GLFW/CMakeFiles/uninstall.dir
+C:/Projects/Cpp/MiEngine/build/dependencies/GLFW/CMakeFiles/INSTALL.dir
+C:/Projects/Cpp/MiEngine/build/dependencies/GLFW/CMakeFiles/ALL_BUILD.dir
+C:/Projects/Cpp/MiEngine/build/dependencies/GLFW/src/CMakeFiles/glfw.dir
+C:/Projects/Cpp/MiEngine/build/dependencies/GLFW/src/CMakeFiles/update_mappings.dir
+C:/Projects/Cpp/MiEngine/build/dependencies/GLFW/src/CMakeFiles/INSTALL.dir
+C:/Projects/Cpp/MiEngine/build/dependencies/GLFW/docs/CMakeFiles/INSTALL.dir

@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/470559d664acf421f333da53d4c8442f/glfw-populate.rule
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4adfd72a0ee2ab5e12311ebef5fba256/glfw-populate-complete.rule
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-build.rule
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-configure.rule
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-download.rule
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-install.rule
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-mkdir.rule
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-patch.rule
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-test.rule
+C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-update.rule

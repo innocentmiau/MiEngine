@@ -1,0 +1,10 @@
+^C:\PROJECTS\CPP\MIENGINE\BUILD\CMAKEFILES\14CD82409650BF9530D5FC6E12E5D848\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Projects/Cpp/MiEngine -BC:/Projects/Cpp/MiEngine/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Projects/Cpp/MiEngine/build/hello_window.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/470559d664acf421f333da53d4c8442f/glfw-populate.rule"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4adfd72a0ee2ab5e12311ebef5fba256/glfw-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-build.rule"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-download.rule"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-install.rule"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-test.rule"
+		},
+		{
+			"file" : "C:/Projects/Cpp/MiEngine/build/_deps/glfw-subbuild/CMakeFiles/4e9f796baa2990c2cad1f825bb1133b1/glfw-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glfw-populate"
+		],
+		"name" : "glfw-populate"
+	}
+}

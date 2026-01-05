@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Projects\Cpp\MiEngine\build\_deps\glfw-subbuild\CMakeFiles\470559d664acf421f333da53d4c8442f\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{44D9EEEF-6FF7-3B74-A076-2A6D3009B71A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

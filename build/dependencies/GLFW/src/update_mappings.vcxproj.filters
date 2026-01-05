@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Projects\Cpp\MiEngine\build\CMakeFiles\0d8259d0cf6060cc6474a692db4dd6e5\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Projects\Cpp\MiEngine\dependencies\GLFW\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Projects\Cpp\MiEngine\dependencies\GLFW\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\Projects\Cpp\MiEngine\dependencies\GLFW\CMake\GenerateMappings.cmake" />
+    <None Include="C:\Projects\Cpp\MiEngine\build\dependencies\GLFW\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9AEED02C-29AD-35A0-B861-E8816CBB3416}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{08185839-9EC8-30C2-A433-49ED57C96E24}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
