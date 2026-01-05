@@ -8,17 +8,10 @@
 ## Índice
 
 1. [Introdução](#introdução)
-2. [Arquitetura do Projeto](#arquitetura-do-projeto)
+2. [Organização do Projeto](#organização-do-projeto)
 3. [Tecnologias e Bibliotecas Utilizadas](#tecnologias-e-bibliotecas-utilizadas)
 4. [Implementação Técnica](#implementação-técnica)
-   - [Sistema de Renderização](#sistema-de-renderização)
-   - [Carregamento de Modelos 3D](#carregamento-de-modelos-3d)
-   - [Sistema de Câmara](#sistema-de-câmara)
-   - [Shaders e Iluminação](#shaders-e-iluminação)
-   - [Sistema ECS](#sistema-ecs)
-5. [Estrutura de Ficheiros](#estrutura-de-ficheiros)
 6. [Compilação e Execução](#compilação-e-execução)
-7. [Dificuldades Encontradas](#dificuldades-encontradas)
 8. [Melhorias Futuras](#melhorias-futuras)
 9. [Bibliografia](#bibliografia)
 
